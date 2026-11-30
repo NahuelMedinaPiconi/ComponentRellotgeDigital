@@ -1,4 +1,4 @@
-package medina_piconi_nahuel_dl03_tasca.gui;
+package medina_piconi_nahuel_dl03_tasca.dto;
 
 import java.util.EventObject;
 

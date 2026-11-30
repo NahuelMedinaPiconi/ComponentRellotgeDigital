@@ -1,6 +1,7 @@
-package medina_piconi_nahuel_dl03_tasca.gui;
+package medina_piconi_nahuel_dl03_tasca.component;
 
 import java.util.EventListener;
+import medina_piconi_nahuel_dl03_tasca.dto.AlarmaEvent;
 
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
