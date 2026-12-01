@@ -109,11 +109,6 @@ public class RellotgeDigital extends JLabel implements Serializable {
         }
     }
 
-    void setClock(Clock clock) {
-        this.clock = clock != null ? clock : Clock.systemDefaultZone();
-        actualitzarHora();
-    }
-
     public boolean isFormat24H() {
         return format24H;
     }
